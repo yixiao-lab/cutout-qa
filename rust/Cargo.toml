@@ -10,6 +10,7 @@ repository = "https://github.com/yixiao-lab/cutout-qa"
 documentation = "https://docs.rs/cutout-qa"
 keywords = ["image", "png", "amazon", "passport", "ecommerce"]
 categories = ["command-line-utilities", "multimedia::images"]
+include = ["src/**", "Cargo.toml", "LICENSE", "README.md"]
 
 [dependencies]
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
