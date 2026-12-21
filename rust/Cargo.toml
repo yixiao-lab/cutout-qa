@@ -1,0 +1,15 @@
+[package]
+name = "cutout-qa"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight Rust CLI and library to audit Amazon pure-white (#FFFFFF) product cutouts, transparent PNG alpha channels, and passport/ID photo backgrounds."
+license = "MIT"
+readme = "README.md"
+homepage = "https://remove-bg.cc"
+repository = "https://github.com/yixiao-lab/cutout-qa"
+documentation = "https://docs.rs/cutout-qa"
+keywords = ["image", "png", "amazon", "passport", "ecommerce"]
+categories = ["command-line-utilities", "multimedia::images"]
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }

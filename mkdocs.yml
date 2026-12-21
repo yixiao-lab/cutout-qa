@@ -1,0 +1,19 @@
+site_name: cutout-qa Documentation
+site_description: Lightweight multi-language CLI (Python, Go, Rust, Node.js) and GitHub Action for auditing Amazon #FFFFFF product cutouts, transparent PNG alpha channels, and 300 DPI passport photo backgrounds.
+site_url: https://cutout-qa.readthedocs.io/
+repo_url: https://github.com/yixiao-lab/cutout-qa
+repo_name: yixiao-lab/cutout-qa
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+
+nav:
+  - Overview: index.md
+  - Amazon White Background QA: amazon-white-background.md
+  - Passport & Visa 300 DPI QA: passport-photo-qa.md
+  - Transparent PNG Alpha Audit: transparent-png-alpha.md
+  - GitHub Action & CI Usage: github-action.md

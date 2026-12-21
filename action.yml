@@ -1,0 +1,77 @@
+name: "Cutout & White-Background QA"
+description: "Audit Amazon pure-white (#FFFFFF) product cutouts, true transparent PNG alpha channels, and 300 DPI passport/ID photo backgrounds in CI."
+author: "yixiao-lab"
+branding:
+  icon: "check-circle"
+  color: "blue"
+
+inputs:
+  command:
+    description: "Audit command to run: amazon, alpha, or passport."
+    required: true
+    default: "amazon"
+  path:
+    description: "Image file or directory to audit."
+    required: true
+  tolerance:
+    description: "RGB tolerance for pure-white border check (amazon command)."
+    required: false
+    default: "0"
+  min-side:
+    description: "Minimum longest side in pixels (amazon command)."
+    required: false
+    default: "1600"
+  min-fill:
+    description: "Minimum subject framing percentage (amazon command)."
+    required: false
+    default: "85"
+  preset:
+    description: "Passport preset: us, uk, schengen, or lightblue_id (passport command)."
+    required: false
+    default: "us"
+  bg:
+    description: "Optional passport background override: white, lightblue, skyblue, or gray."
+    required: false
+    default: ""
+  json:
+    description: "Output machine-readable JSON (true/false)."
+    required: false
+    default: "false"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Install Pillow
+      shell: bash
+      run: python -m pip install --quiet --upgrade Pillow
+
+    - name: Run cutout-qa
+      shell: bash
+      env:
+        QA_CMD: ${{ inputs.command }}
+        QA_PATH: ${{ inputs.path }}
+        QA_TOLERANCE: ${{ inputs.tolerance }}
+        QA_MIN_SIDE: ${{ inputs.min-side }}
+        QA_MIN_FILL: ${{ inputs.min-fill }}
+        QA_PRESET: ${{ inputs.preset }}
+        QA_BG: ${{ inputs.bg }}
+        QA_JSON: ${{ inputs.json }}
+      run: |
+        ARGS=("$QA_CMD" "$QA_PATH")
+        if [ "$QA_CMD" = "amazon" ]; then
+          ARGS+=(--tolerance "$QA_TOLERANCE" --min-side "$QA_MIN_SIDE" --min-fill "$QA_MIN_FILL")
+        elif [ "$QA_CMD" = "passport" ]; then
+          ARGS+=(--preset "$QA_PRESET")
+          if [ -n "$QA_BG" ]; then
+            ARGS+=(--bg "$QA_BG")
+          fi
+        fi
+        if [ "$QA_JSON" = "true" ]; then
+          ARGS+=(--json)
+        fi
+        PYTHONPATH="${{ github.action_path }}/src" python -m cutout_qa.cli "${ARGS[@]}"
