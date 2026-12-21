@@ -467,9 +467,9 @@ mod tests {
         let pass_path = dir.join("mug_pass.png");
         let pass_img = ImageBuffer::from_fn(1600, 1600, |x, y| {
             if (240..=1360).contains(&x) && (96..=1504).contains(&y) {
-                Rgba([40, 75, 130, 255])
+                Rgba([40u8, 75, 130, 255])
             } else {
-                Rgba([255, 255, 255, 255])
+                Rgba([255u8, 255, 255, 255])
             }
         });
         pass_img.save(&pass_path).unwrap();
@@ -481,9 +481,9 @@ mod tests {
         let fail_path = dir.join("offwhite_fail.png");
         let fail_img = ImageBuffer::from_fn(1600, 1600, |x, y| {
             if (450..=1150).contains(&x) && (450..=1150).contains(&y) {
-                Rgba([30, 30, 30, 255])
+                Rgba([30u8, 30, 30, 255])
             } else {
-                Rgba([252, 252, 252, 255])
+                Rgba([252u8, 252, 252, 255])
             }
         });
         fail_img.save(&fail_path).unwrap();
@@ -510,9 +510,9 @@ mod tests {
         let real_img = ImageBuffer::from_fn(120, 120, |x, y| {
             if (30..90).contains(&x) && (30..90).contains(&y) {
                 let edge = x == 30 || x == 89 || y == 30 || y == 89;
-                Rgba([20, 120, 200, if edge { 128 } else { 255 }])
+                Rgba([20u8, 120, 200, if edge { 128 } else { 255 }])
             } else {
-                Rgba([0, 0, 0, 0])
+                Rgba([0u8, 0, 0, 0])
             }
         });
         real_img.save(&real_path).unwrap();
