@@ -1,0 +1,48 @@
+{
+  "name": "cutout-qa",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js CLI and library to audit Amazon pure-white (#FFFFFF) product cutouts, true transparent PNG alpha channels, and passport/ID photo backgrounds.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "cutout-qa": "./bin/cutout-qa.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "png",
+    "transparent-png",
+    "alpha-channel",
+    "amazon-images",
+    "ecommerce-qa",
+    "passport-photo",
+    "background-removal",
+    "image-audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "yixiao-lab",
+  "license": "MIT",
+  "homepage": "https://remove-bg.cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yixiao-lab/cutout-qa.git",
+    "directory": "node"
+  },
+  "bugs": {
+    "url": "https://github.com/yixiao-lab/cutout-qa/issues"
+  }
+}
