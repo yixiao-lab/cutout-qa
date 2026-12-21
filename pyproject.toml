@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutout-qa"
+version = "0.1.0"
+description = "Lightweight Python CLI to audit Amazon #FFFFFF product images, transparent PNG alpha channels, and 300 DPI passport/ID photo backgrounds."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+  "Pillow>=10.0.0",
+]
+keywords = [
+  "image-processing",
+  "amazon-images",
+  "passport-photo",
+  "transparent-png",
+  "alpha-channel",
+  "ecommerce-qa",
+  "background-removal",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+cutout-qa = "cutout_qa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
