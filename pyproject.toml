@@ -29,6 +29,11 @@ classifiers = [
   "Topic :: Multimedia :: Graphics",
 ]
 
+[project.urls]
+Homepage = "https://remove-bg.cc"
+Repository = "https://github.com/yixiao-lab/cutout-qa"
+Issues = "https://github.com/yixiao-lab/cutout-qa/issues"
+
 [project.scripts]
 cutout-qa = "cutout_qa.cli:main"
 
