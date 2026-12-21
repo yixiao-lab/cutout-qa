@@ -1,5 +1,5 @@
 name: "Cutout & White-Background QA"
-description: "Audit Amazon pure-white (#FFFFFF) product cutouts, true transparent PNG alpha channels, and 300 DPI passport/ID photo backgrounds in CI."
+description: "Audit Amazon pure-white (#FFFFFF) cutouts, transparent PNG alpha channels, and passport photos in CI."
 author: "yixiao-lab"
 branding:
   icon: "check-circle"
