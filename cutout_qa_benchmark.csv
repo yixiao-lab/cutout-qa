@@ -1,0 +1,7 @@
+file,width_px,height_px,dpi,border_pure_white_pct,subject_height_pct,semitransparent_px,dark_fringe_halo_px,dark_fringe_ratio_pct,png_kb,webp_lossless_kb,webp_q90_kb,amazon_main_pass,description
+01_amazon_compliant_2000x2000_ffffff.png,2000,2000,300,100.0,86.1,0,0,0.0,15.7,1.5,12.1,PASS,Amazon compliant pure #FFFFFF product image (86% height)
+02_amazon_offwhite_fail_fcfcfc.png,2000,2000,300,0.0,86.1,0,0,0.0,15.7,1.5,12.1,FAIL,Off-white #FCFCFC background rejection trap
+03_transparent_png_alpha_halo_fail.png,1000,1000,300,0.0,87.7,20572,20572,100.0,6.5,1.2,5.4,FAIL,Transparent PNG with dark premultiplied alpha edge halo
+04_transparent_png_clean_cutout.png,1000,1000,300,0.0,86.1,0,0,0.0,5.5,0.6,4.1,FAIL,Clean transparent PNG cutout with zero dark fringe
+05_us_passport_600x600_300dpi_white.png,600,600,300,79.01,89.0,0,0,0.0,3.0,1.2,5.5,FAIL,US Passport 2x2 in @ 300 DPI pure white background
+06_jp_id_413x531_300dpi_lightblue.png,413,531,300,0.0,89.1,0,0,0.0,2.2,1.0,4.2,FAIL,Japan ID/MyNumber 35x45mm @ 300 DPI light-blue (#D8ECFA)
