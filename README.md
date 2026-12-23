@@ -1,5 +1,7 @@
 # cutout-qa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25527576.svg)](https://doi.org/10.5281/zenodo.25527576) [![PyPI](https://img.shields.io/pypi/v/cutout-qa.svg)](https://pypi.org/project/cutout-qa/) [![Crates.io](https://img.shields.io/crates/v/cutout-qa.svg)](https://crates.io/crates/cutout-qa) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 > **Disclosure:** I build [remove-bg.cc](https://remove-bg.cc/?utm_source=github&utm_medium=readme&utm_campaign=cutout_qa_202612&utm_content=cutout-qa), an independent online background remover (unrelated to remove.bg). This open-source CLI is a standalone Python utility extracted from our internal e-commerce and ID-photo QA checks—you can run it completely offline on any image from any editor without ever visiting our website.
 
 `cutout-qa` is a lightweight, Pillow-only Python CLI (`>= 3.9`, **no NumPy or OpenCV required**) that catches the exact pixel-level defects that cause automated rejections on Amazon Seller Central, Shopify storefronts, print kiosks, and government passport/visa portals.
