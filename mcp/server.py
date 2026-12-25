@@ -23,6 +23,7 @@ from PIL import Image
 SERVER_INFO = {
     "name": "cutout-qa-mcp",
     "version": "0.1.4",
+    "description": "Local offline MCP server auditing e-commerce pure-white (#FFFFFF) product borders, transparent PNG alpha halos, and 300 DPI passport/ID dimensions.",
 }
 
 TOOLS = [
