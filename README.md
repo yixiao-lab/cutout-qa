@@ -170,3 +170,5 @@ If you need to generate clean transparent cutouts, swap to Amazon `#FFFFFF` whit
 - [W3C Portable Network Graphics (PNG) Specification (Third Edition)](https://www.w3.org/TR/png-3/)
 
 *Source: `yixiao-lab/cutout-qa` — MIT Licensed, published December 21, 2026.*
+
+<!-- mcp-name: io.github.yixiao-lab/cutout-qa -->
