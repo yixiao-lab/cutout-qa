@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cutout-qa"
-version = "0.1.0"
+version = "0.1.5"
 description = "Lightweight Python CLI to audit Amazon #FFFFFF product images, transparent PNG alpha channels, and 300 DPI passport/ID photo backgrounds."
 readme = "README.md"
 license = { text = "MIT" }
